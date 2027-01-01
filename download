@@ -1,0 +1,30 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.pfx
+credentials.json
+token.json
+# Runtime files and dependency/build output
+node_modules/
+native-engine/
+*.exe
+*.dll
+*.pdb
+bin/
+obj/
+*.log
+# Private project references and generated game content
+.agent-workbench/
+.workbench-backup*/
+*.rbxl
+*.rbxlx
+*.blend
+*.blend1
+# Local IDE and OS state
+.vs/
+.vscode/
+.DS_Store
+Thumbs.db
